@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Footy Tracker",
+    "slug": "footy-tracker",
+    "scheme": "footy",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
